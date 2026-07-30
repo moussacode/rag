@@ -1,0 +1,26 @@
+# Environnement virtuel
+venv/
+.env
+
+# Base vectorielle Chroma
+chroma_db/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.temp
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
